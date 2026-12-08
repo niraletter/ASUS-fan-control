@@ -2,7 +2,8 @@
 
 A bar widget for ASUS laptops on Linux to monitor fan speed and temperatures, switch thermal profiles, and set manual fan speeds directly through the Embedded Controller (EC).
 
-![ASUS Fan Control Preview](preview.png)
+![ASUS Fan Control Preview](<img width="763" height="680" alt="preview" src="https://github.com/user-attachments/assets/fe3a3491-6f4e-4581-8a3c-d6957972852a" />
+)
 
 ## Features
 

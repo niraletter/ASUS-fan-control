@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "niraletter.fan-control",
+  "name": "Fan Control",
+  "version": "1.0.0",
+  "author": "niraletter",
+  "license": "MIT",
+  "repository": "https://github.com/niraletter/ASUS-fan-control",
+  "description": "Monitor CPU fan RPM and temperatures, switch ASUS thermal profiles, and control fan speed directly via EC",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Fan Control",
+    "description": "Live fan RPM, temperatures, thermal profiles, and direct EC fan speed control",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
